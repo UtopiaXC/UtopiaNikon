@@ -1,0 +1,14 @@
+name: camera_protocol
+description: Decoupled camera control protocol library supporting PTP/IP and Nikon DSLR extensions.
+version: 0.1.0
+publish_to: 'none'
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  meta: ^1.16.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.26.0

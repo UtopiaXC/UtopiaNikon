@@ -1,0 +1,15 @@
+name: raw_processor
+description: Pure Dart NEF/RAW parser, Nikon lossless/lossy decompressor, Bayer demosaic, and tone renderer.
+version: 0.1.0
+publish_to: 'none'
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  image: ^4.5.4
+  meta: ^1.16.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.26.0
